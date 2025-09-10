@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pth
+*.log
+*.mp4
+*.wav
+checkpoints/
+results/
+
